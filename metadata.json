@@ -1,0 +1,6 @@
+{
+  "name": "NiSWA Stage",
+  "description": "Digital stage for Nigerlites Spoken Word Artistes (NiSWA) in Minna, Niger State — weekly challenges, Voice Wall, Dzukogi Competition Hub, Verse Coach, and branches.",
+  "requestFramePermissions": ["microphone", "camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
